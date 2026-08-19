@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistem Pendaftaran Prakerin 2026/2027</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      color: #333;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 10px;
+    }
+
+    .logo {
+      width: 50px;
+      height: auto;
+    }
+
+    .title-group h1 {
+      margin: 0;
+      font-size: 24px;
+      color: #002b49;
+    }
+
+    .title-group p {
+      margin: 2px 0 0 0;
+      font-size: 12px;
+      font-style: italic;
+      color: #666;
+    }
+
+    .nav {
+      margin: 15px 0 20px 0;
+      border-top: 1px solid #ccc;
+      border-bottom: 1px solid #ccc;
+      padding: 8px 0;
+    }
+
+    .nav a {
+      margin-right: 15px;
+      text-decoration: none;
+      color: #0056b3;
+      font-size: 14px;
+    }
+
+    .nav a:hover {
+      text-decoration: underline;
+    }
+
+    .info-section h3 {
+      margin-bottom: 10px;
+    }
+
+    .info-section p {
+      margin: 4px 0;
+      font-size: 14px;
+    }
+
+    .form-section {
+      margin-top: 25px;
+    }
+
+    .form-section h3 {
+      margin-bottom: 10px;
+    }
+
+    table {
+      width: 100%;
+      max-width: 650px;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      border: 1px solid #777;
+      padding: 8px 12px;
+      font-size: 14px;
+    }
+
+    th {
+      background-color: #f2f2f2;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="date"],
+    select {
+      width: 95%;
+      padding: 5px;
+      font-size: 13px;
+      box-sizing: border-box;
+    }
+
+    .radio-group label {
+      margin-right: 15px;
+    }
+
+    .btn-submit {
+      margin-top: 15px;
+      padding: 8px 20px;
+      background-color: #0056b3;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .btn-submit:hover {
+      background-color: #003d80;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <!-- Ganti logo.png dengan nama file logomu -->
+    <img src="sego.jpg" alt="Logo Sekolah" class="Telkom" width="75" height="75">
+    <div class="title-group">
+      <h1>SISTEM PENDAFTARAN PRAKERIN 2026/2027</h1>
+      <p>Learn, Experience, and Grow</p>
+    </div>
+  </div>
+
+  <!-- Navigasi -->
+  <div class="nav">
+    <a href="#">Beranda</a>
+    <a href="#">Informasi</a>
+    <a href="#">Industri</a>
+    <a href="#">Pendaftaran</a>
+    <a href="#">Kontak</a>
+  </div>
+
+  <div class="info-section">
+    <h3>Informasi Prakerin</h3>
+    <p><strong>Periode:</strong> Januari - Maret 2027</p>
+    <p><strong>Peserta:</strong> Siswa Kelas XI</p>
+    <p><strong>Durasi:</strong> 3 TAHUN</p>
+    <p><strong>Lokasi:</strong> Perusahaan Mitra Sekolah</p>
+  </div>
+
+  <div class="form-section">
+    <h3>Formulir Pendaftaran</h3>
+    <form action="#" method="POST">
+      <table>
+        <thead>
+          <tr>
+            <th colspan="2">DATA PESERTA PRAKERIN</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td width="35%">Nama Lengkap</td>
+            <td><input type="text" name="nama" required></td>
+          </tr>
+          <tr>
+            <td>NIS</td>
+            <td><input type="text" name="nis" required></td>
+          </tr>
+          <tr>
+            <td>Kelas</td>
+            <td>
+              <select name="kelas">
+                <option value="">Pilih Kelas</option>
+                <option value="XI RPL 1">XI RPL 1</option>
+                <option value="XI RPL 2">XI RPL 2</option>
+                <option value="XI TKJ 1">XI TKJ 1</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>Jurusan</td>
+            <td>
+              <select name="jurusan">
+                <option value="">Pilih Jurusan</option>
+                <option value="RPL">Rekayasa Perangkat Lunak</option>
+                <option value="TKJ">Teknik Komputer & Jaringan</option>
+                <option value="MM">Multimedia</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>Jenis Kelamin</td>
+            <td class="radio-group">
+              <label><input type="radio" name="jk" value="L"> Laki-laki</label>
+              <label><input type="radio" name="jk" value="P"> Perempuan</label>
+            </td>
+          </tr>
+          <tr>
+            <td>Tanggal Lahir</td>
+            <td><input type="date" name="tgl_lahir"></td>
+          </tr>
+          <tr>
+            <td>Email</td>
+            <td><input type="email" name="email"></td>
+          </tr>
+          <tr>
+            <td>No WhatsApp</td>
+            <td><input type="text" name="no_wa"></td>
+          </tr>
+          <tr>
+            <td>Bidang Prakerin</td>
+            <td>
+              <select name="bidang">
+                <option value="">Pilih Bidang</option>
+                <option value="Web Developer">Web Developer</option>
+                <option value="Network Engineer">Network Engineer</option>
+                <option value="Graphic Designer">Graphic Designer</option>
+              </select>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <button type="submit" class="btn-submit">Kirim Pendaftaran</button>
+    </form>
+  </div>
+
+</body>
+
+</html>
